@@ -1,0 +1,40 @@
+# data.json。储存 RemoteDB 的密码派生物、E2EE 密钥、P2P 房间口令。防泄漏。
+.obsidian/plugins/*/data.json
+
+# 仅本地存储
+/90 私人笔记/
+
+# 界面状态。打开的标签页、窗口布局、图谱视图
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
+.obsidian/cache/
+.obsidian/plugins/*/cache/
+
+# Obsidian 回收站
+.trash/
+
+# 第三方插件的构建产物
+.obsidian/plugins/*/main.js
+
+# 系统与编辑器垃圾
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
+~$*
+
+# 临时文件与备份包
+*.tmp
+*.bak
+*.zip
+*.tar.gz
+
+# 脚本
+__pycache__/
+*.py[cod]
+node_modules/
