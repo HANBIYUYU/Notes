@@ -2,7 +2,7 @@
 .obsidian/plugins/*/data.json
 
 # 仅本地存储
-/90 私人笔记/
+/90 仅本地/
 
 # 界面状态。打开的标签页、窗口布局、图谱视图
 .obsidian/workspace.json
@@ -38,3 +38,6 @@ desktop.ini
 __pycache__/
 *.py[cod]
 node_modules/
+
+# 整理记录，只留本地
+/00 整理记录.md

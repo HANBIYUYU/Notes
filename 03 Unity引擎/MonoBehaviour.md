@@ -10,6 +10,8 @@ created: 2026-11-29
 updated: 2026-11-29
 ---
 
+继承自Behaviour基类。
+
 Unity中所有需要挂载到GameObject上，并参与游戏循环的脚本的基类。
 
 成员函数：

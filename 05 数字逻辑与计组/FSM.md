@@ -1,0 +1,21 @@
+---
+title: FSM
+aliases:
+  - 有限状态机
+  - Finite State Machine
+tags:
+  - digital-logic
+created: 2026-12-03
+updated: 2026-12-03
+---
+
+finite state machine
+有限状态机。
+
+众所周知。
+
+## 相关
+
+- [[状态图]]
+- [[状态表]]
+- [[触发器]]
