@@ -1,5 +1,5 @@
 ---
-title: Scaling Law
+title: ScalingLaw
 aliases:
   - 规模定律
   - Scaling Theory
