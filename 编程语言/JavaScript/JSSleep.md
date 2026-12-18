@@ -11,6 +11,11 @@ updated: 2026-12-18
 
 本身是一个回调。
 
+function sleep(ms){
+    return new Promise(resolve => 
+        {setTimeout(resolve,ms)})
+}
+
 ## 相关
 
 - [[等待]]
