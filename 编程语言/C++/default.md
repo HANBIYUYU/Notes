@@ -6,6 +6,7 @@ aliases:
   - 默认函数
 tags:
   - type/概念
+  - aspect/语法与表层结构
 created: 2026-11-29
 updated: 2026-11-29
 ---

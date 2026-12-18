@@ -5,6 +5,7 @@ aliases:
   - 抽象方法
 tags:
   - type/概念
+  - aspect/对象模型
 created: 2026-11-29
 updated: 2026-12-18
 ---

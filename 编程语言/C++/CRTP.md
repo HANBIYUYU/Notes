@@ -5,6 +5,8 @@ aliases:
   - Curiously Recurring Template Pattern
 tags:
   - type/概念
+  - aspect/类型系统
+  - aspect/元编程与扩展机制
 created: 2026-11-29
 updated: 2026-11-29
 ---

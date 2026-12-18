@@ -2,6 +2,7 @@
 title: prototype
 tags:
   - type/概念
+  - aspect/对象模型
 created: 2026-12-17
 updated: 2026-12-18
 ---

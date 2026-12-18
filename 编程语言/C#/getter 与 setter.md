@@ -4,6 +4,7 @@ aliases:
   - Getter与Setter
 tags:
   - type/概念
+  - aspect/对象模型
 status: stub
 created: 2026-11-28
 updated: 2026-11-28

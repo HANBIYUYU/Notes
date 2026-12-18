@@ -5,6 +5,7 @@ aliases:
   - 访问控制
 tags:
   - type/概念
+  - aspect/模块化与抽象边界
 created: 2026-11-29
 updated: 2026-11-29
 ---

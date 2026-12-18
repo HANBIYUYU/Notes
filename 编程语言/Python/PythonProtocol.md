@@ -2,6 +2,7 @@
 title: PythonProtocol
 tags:
   - type/概念
+  - aspect/类型系统
 created: 2026-12-08
 updated: 2026-12-18
 ---

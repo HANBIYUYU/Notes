@@ -2,6 +2,7 @@
 title: yield
 tags:
   - type/概念
+  - aspect/控制流与错误处理
 created: 2026-12-13
 updated: 2026-12-18
 ---
