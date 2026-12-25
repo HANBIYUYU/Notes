@@ -16,5 +16,5 @@ conditional edge根据条件选择下一步。
 ## 相关
 
 - [[LangChain 与 LlamaIndex]]
-- [[AI 应用/LangChain/Node]]
+- [[Node]]
 - [[AgentLoop]]
