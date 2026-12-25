@@ -6,10 +6,11 @@ aliases:
   - System.Object
   - 万物之源
 tags:
-  - type/概念
+  - 概念
   - aspect/对象模型
 created: 2026-11-29
 updated: 2026-12-18
+status: 可扩充
 ---
 
 flutter(dart)中的Object是一切类的终极基类。万物都是Object。
@@ -34,4 +35,5 @@ GameObject是场景中的组件，并非代码层面上的Object。
 - [[虚函数与纯虚函数]]
 - [[Behaviour]]
 - [[UnityEngine]]
+- [[abstract]]
 

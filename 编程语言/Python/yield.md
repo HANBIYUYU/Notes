@@ -1,10 +1,11 @@
 ---
 title: yield
 tags:
-  - type/概念
+  - 概念
   - aspect/控制流与错误处理
 created: 2026-12-13
 updated: 2026-12-18
+status: 可扩充
 ---
 
 当函数被next()调用时，产出一个值给调用方，同时暂停当前函数，等下次被next()时继续。

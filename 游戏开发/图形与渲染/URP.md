@@ -5,9 +5,10 @@ aliases:
   - 通用渲染管线
   - 渲染管线
 tags:
-  - type/概念
+  - 概念
 created: 2026-11-28
 updated: 2026-11-28
+status: 可扩充
 ---
 
 universal render pipeline
@@ -22,3 +23,5 @@ universal render pipeline
 - [[PostFX]]
 - [[Volume]]
 - [[平行光]]
+- [[从零到一复刻 3C 系统]]
+- [[着色器语言与图形 API]]

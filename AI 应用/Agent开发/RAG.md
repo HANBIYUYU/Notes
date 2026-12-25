@@ -4,9 +4,10 @@ aliases:
   - 检索增强生成
   - Retrieval Augmented Generation
 tags:
-  - type/概念
+  - 概念
 created: 2026-12-07
 updated: 2026-12-07
+status: 可扩充
 ---
 
 检索增强生成。
@@ -46,3 +47,5 @@ https://www.zhihu.com/tardis/zm/art/675509396
 - [[向量索引]]
 - [[提示词]]
 - [[AgentLoop]]
+- [[Obsidian 知识库纠错系统]]
+- [[YuPilot]]

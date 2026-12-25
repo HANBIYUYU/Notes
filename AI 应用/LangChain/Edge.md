@@ -1,9 +1,10 @@
 ---
 title: Edge
 tags:
-  - type/概念
+  - 概念
 created: 2026-12-09
 updated: 2026-12-18
+status: 可扩充
 ---
 
 Langchain框架中，连接Node的方法。

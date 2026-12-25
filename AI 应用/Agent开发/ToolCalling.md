@@ -1,9 +1,10 @@
 ---
 title: ToolCalling
 tags:
-  - type/概念
+  - 概念
 created: 2026-12-09
 updated: 2026-12-18
+status: 可扩充
 ---
 
 LLM收到tool call许可

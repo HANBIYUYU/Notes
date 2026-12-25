@@ -1,9 +1,10 @@
 ---
 title: UnityEngine
 tags:
-  - type/概念
+  - 概念
 created: 2026-11-28
 updated: 2026-12-05
+status: 可扩充
 ---
 Unity引擎的名字空间。
 

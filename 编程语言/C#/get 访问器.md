@@ -6,10 +6,11 @@ aliases:
   - set
   - 属性访问器
 tags:
-  - type/概念
+  - 概念
   - aspect/对象模型
 created: 2026-11-30
 updated: 2026-11-30
+status: 可扩充
 ---
 
 c#属性的访问器。

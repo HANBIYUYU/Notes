@@ -1,9 +1,10 @@
 ---
 title: CI和CD
 tags:
-  - type/概念
+  - 概念
 created: 2026-12-19
 updated: 2026-12-25
+status: 可扩充
 ---
 
 持续集成，持续交付。

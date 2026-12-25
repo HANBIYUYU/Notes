@@ -5,9 +5,10 @@ aliases:
   - 假null
   - UnityEngine.Object
 tags:
-  - type/概念
+  - 概念
 created: 2026-11-29
 updated: 2026-12-18
+status: 可扩充
 ---
 
 Unity中用来销毁GameObject的方法。

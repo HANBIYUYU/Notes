@@ -4,9 +4,10 @@ aliases:
   - 后处理
   - Post Processing
 tags:
-  - type/概念
+  - 概念
 created: 2026-11-28
 updated: 2026-11-28
+status: 可扩充
 ---
 
 后处理
@@ -20,3 +21,4 @@ Vignette 把四角压暗。
 - [[Volume]]
 - [[URP]]
 - [[着色器]]
+- [[平行光]]

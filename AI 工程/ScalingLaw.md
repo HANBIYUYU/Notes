@@ -4,9 +4,10 @@ aliases:
   - 规模定律
   - Scaling Theory
 tags:
-  - type/概念
+  - 概念
 created: 2026-12-07
 updated: 2026-12-07
+status: 可扩充
 ---
 
 经验主义的理论。

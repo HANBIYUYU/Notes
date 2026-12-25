@@ -6,10 +6,11 @@ aliases:
   - cmd
   - PowerShell
 tags:
-  - type/操作
+  - 实践
   - aspect/运行时环境与互操作
 created: 2026-11-30
 updated: 2026-11-30
+status: 可扩充
 ---
 
 cmd

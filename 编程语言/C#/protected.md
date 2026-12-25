@@ -4,10 +4,11 @@ aliases:
   - 访问修饰符
   - 访问控制
 tags:
-  - type/概念
+  - 概念
   - aspect/模块化与抽象边界
 created: 2026-11-29
 updated: 2026-11-29
+status: 可扩充
 ---
 
 
@@ -21,3 +22,4 @@ private则是只有这个类自己能访问，不包含子类。
 
 - [[public 与 private]]
 - [[abstract]]
+- [[友元]]

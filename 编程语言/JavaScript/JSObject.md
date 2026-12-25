@@ -1,10 +1,11 @@
 ---
 title: JSObject
 tags:
-  - type/概念
+  - 概念
   - aspect/对象模型
 created: 2026-12-17
 updated: 2026-12-18
+status: 可扩充
 ---
 
 js中，对象即键值对集合。

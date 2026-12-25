@@ -5,9 +5,10 @@ aliases:
   - 换行符
   - CRLF
 tags:
-  - type/操作
+  - 实践
 created: 2026-12-01
 updated: 2026-12-03
+status: 可扩充
 ---
 
 git的配置文件。

@@ -5,9 +5,10 @@ aliases:
   - Git
   - Git commands
 tags:
-  - type/操作
+  - 实践
 created: 2026-11-25
 updated: 2026-11-25
+status: 可扩充
 ---
 
 git pull
@@ -26,3 +27,9 @@ git reset --soft HEAD～1 撤销一次本地commit。 当这个commit没有父�
 ## 相关
 
 - [[跨设备文件级实时同步]]
+- [[CI和CD]]
+- [[GitHubFork]]
+- [[git 分支]]
+- [[gitattributes]]
+- [[gitkeep]]
+- [[Shell 指令]]

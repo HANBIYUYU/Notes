@@ -4,11 +4,11 @@ aliases:
   - 有限状态机
   - Finite State Machine
 tags:
-  - type/概念
-  - src/课程
+  - 校内
+  - 概念
 created: 2026-12-03
 updated: 2026-12-03
-reviewed: 2026-12-18
+status: 可扩充
 ---
 
 finite state machine
@@ -19,3 +19,4 @@ finite state machine
 
 - [[状态图]]
 - [[触发器]]
+- [[数字逻辑纠错报告]]

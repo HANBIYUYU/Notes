@@ -9,9 +9,10 @@ aliases:
   - Slang
   - 图形API
 tags:
-  - type/概念
+  - 概念
 created: 2026-11-24
 updated: 2026-11-24
+status: 可扩充
 ---
 
 着色器没有统一语言，每个图形api都有自己的实现。

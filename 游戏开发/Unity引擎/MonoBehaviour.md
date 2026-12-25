@@ -4,9 +4,10 @@ aliases:
   - 脚本生命周期
   - Monobehaviour
 tags:
-  - type/概念
+  - 概念
 created: 2026-11-29
 updated: 2026-12-18
+status: 可扩充
 ---
 
 继承自Behaviour基类。
@@ -39,4 +40,6 @@ transform 负责描述物体在场景中的位置（Position）、旋转（Rotat
 - [[Destroy]]
 - [[Object 基类]]
 - [[Behaviour]]
+- [[Component]]
+- [[UnityEngine]]
 

@@ -1,10 +1,11 @@
 ---
 title: type
 tags:
-  - type/概念
+  - 概念
   - aspect/类型系统
 created: 2026-12-13
 updated: 2026-12-18
+status: 可扩充
 ---
 
 类对象是type的实例。
@@ -17,3 +18,7 @@ updated: 2026-12-18
 
 - [[JSObject]]
 - [[prototype]]
+- [[__init__ 与魔法方法]]
+- [[f-string]]
+- [[json 与字典]]
+- [[动态类型]]

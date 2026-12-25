@@ -3,10 +3,11 @@ title: watchdog
 aliases:
   - 文件监听
 tags:
-  - type/概念
+  - 概念
   - aspect/运行时环境与互操作
 created: 2026-11-24
 updated: 2026-11-24
+status: 可扩充
 ---
 
 一个python库。

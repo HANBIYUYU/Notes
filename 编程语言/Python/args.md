@@ -1,10 +1,11 @@
 ---
 title: args
 tags:
-  - type/概念
+  - 概念
   - aspect/语法与表层结构
 created: 2026-12-19
 updated: 2026-12-25
+status: 可扩充
 ---
 
 argument 实参
@@ -19,3 +20,5 @@ args是一个约定名。
 
 - [[可选参数]]
 - [[仅限关键词参数]]
+- [[argc]]
+- [[可迭代对象解包]]

@@ -1,10 +1,11 @@
 ---
 title: argc
 tags:
-  - type/概念
+  - 概念
   - aspect/运行时环境与互操作
 created: 2026-11-25
 updated: 2026-12-25
+status: 可扩充
 ---
 arguments count 表示传入实参的数量。
 

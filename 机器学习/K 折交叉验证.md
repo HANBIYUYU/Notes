@@ -5,9 +5,10 @@ aliases:
   - k-fold
   - 交叉验证
 tags:
-  - type/概念
+  - 概念
 created: 2026-11-30
 updated: 2026-11-30
+status: 可扩充
 ---
 
 把数据集划分成几份。

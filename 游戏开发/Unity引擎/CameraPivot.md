@@ -3,9 +3,10 @@ title: CameraPivot
 aliases:
   - 摄像机枢轴
 tags:
-  - type/概念
+  - 概念
 created: 2026-11-29
 updated: 2026-11-29
+status: 可扩充
 ---
 
 摄像机的旋转轴。

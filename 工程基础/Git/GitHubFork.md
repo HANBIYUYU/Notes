@@ -1,9 +1,10 @@
 ---
 title: GitHubFork
 tags:
-  - type/概念
+  - 概念
 created: 2026-12-14
 updated: 2026-12-18
+status: 可扩充
 ---
 
 创建一个仓库的副本仓库。
