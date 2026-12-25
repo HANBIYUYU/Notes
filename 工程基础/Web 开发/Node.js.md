@@ -4,10 +4,14 @@ aliases:
   - nodejs
 tags:
   - type/概念
-status: stub
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-25
 ---
+js的运行时环境之一。
 
-> [!todo] 待补写
-> 还没有任何内容。
+nodejs安装时通常附带npm，但两者并不强行绑定。
+
+## 相关
+
+- [[浏览器]]
+- [[微任务]]

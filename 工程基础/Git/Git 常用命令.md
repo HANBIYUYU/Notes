@@ -16,6 +16,7 @@ git commit
 git clone
 git rebase
 git reset
+git remote
 
 git reset --soft HEAD～1 撤销一次本地commit。 当这个commit没有父提交时无法使用。此时应该使用 git update-ref -d HEAD 。
 

@@ -27,6 +27,10 @@ step1()
 
 中间任何一步返回的Promise的结果为reject或throw，直接进catch。
 
+
+
+其他语言中的Future。
+
 ## 相关
 
 - [[等待]]
